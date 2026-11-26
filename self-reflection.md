@@ -31,7 +31,7 @@ Answer all five required prompts, using each prompt title as a heading. **Prompt
 
 - Think back to the first time you opened RStudio or saw red error text in the console. How did you feel about working with code and data then, and how do you feel now?
 - Describe one or two specific moments when your confidence grew or took a hit. What happened, and why did it affect you the way it did?
-- What helped you build confidence? For example, seeing errors made on purpose in class, working through the "Your turn" exercises, helping or getting help from classmates, or finally getting a stubborn piece of code to run.
+- What helped you build confidence? For example, seeing errors Joey made in class during live coding sessions, working through the "Your turn" exercises, helping or getting help from classmates, or finally getting a stubborn piece of code to run.
 - Do you now see yourself as someone who can code and work with data? If not yet, what would help you get there?
 - What still feels intimidating, and why?
 
